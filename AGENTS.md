@@ -42,4 +42,4 @@
 - 只寫 `data.json`、`theme.css` 與圖片；模板與腳本都不改。之後要修改網站，也是改 data.json 或 theme.css 再重新組裝。
 - 這個 repo 只有模板，不含任何課程內容；講義、考古題請用使用者自己的，不要把它們加進這個 repo。
 - 全站預設台灣繁體中文。
-- 這個 repo 的檔案由作者的私人正本自動產生，修改請自己複製一份再改。
+- 這個 repo 的檔案由 `cmudstudy/cmud-study-skills` 的 `tools/make_dist.py` 自動產生，修改請自己複製一份再改。

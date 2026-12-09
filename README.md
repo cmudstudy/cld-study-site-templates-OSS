@@ -47,6 +47,6 @@ python3 scripts/build.py template.html example-data.json themes/clean.css demo.h
 
 用 Codex、Gemini CLI、Cursor 這類會直接打開資料夾的 AI 工具時，它會先讀根目錄的 `AGENTS.md`，照裡面的流程做。
 
-這裡只有模板，不含任何課程內容；講義與考古題請用自己的。這個 repo 的檔案由私人正本自動產生，請不要直接在這裡修改。
+這裡只有模板，不含任何課程內容；講義與考古題請用自己的。這個 repo 的檔案由公開技能正本 `cmudstudy/cmud-study-skills` 自動產生，請不要直接在這裡修改。
 
 by D45菜菜撈撈
