@@ -34,6 +34,7 @@ python3 scripts/build.py template.html data.json themes/clean.css out.html
 ```bash
 python3 scripts/validate.py data.json          # 單獨檢查 data.json
 python3 scripts/build.py template.html example-data.json themes/clean.css demo.html   # 用範例資料做 demo
+python3 scripts/align_check.py out.html .      # 發布前確認模板沒有被改到
 ```
 
 ## 每個資料夾裡有什麼
@@ -43,10 +44,14 @@ python3 scripts/build.py template.html example-data.json themes/clean.css demo.h
 - `themes/`：配色範例
 - `data-json規範.md`：資料格式規範（已經包含在提示詞裡，這份是方便單獨查閱）
 - `example-data.json`：可直接組裝的範例資料
-- `scripts/`：`build.py` 組裝、`validate.py` 檢查、`align_check.py` 發布前對齊檢查、`pdf_figs.py` 從 PDF 取圖
+- `scripts/`：`build.py` 組裝、`validate.py` 檢查、`align_check.py` 發布前對齊檢查、`pdf_figs.py` 從 PDF 取圖；複習網站另有 `coverage_check.py`（新資料有沒有漏放）
 
 用 Codex、Gemini CLI、Cursor 這類會直接打開資料夾的 AI 工具時，它會先讀根目錄的 `AGENTS.md`，照裡面的流程做。
 
-這裡只有模板，不含任何課程內容；講義與考古題請用自己的。這個 repo 的檔案由公開技能正本 `cmudstudy/cmud-study-skills` 自動產生，請不要直接在這裡修改。
+這裡只有模板，不含任何課程內容；講義與考古題請用自己的。這個 repo 的檔案由公開技能正本 `cmudstudy/cmud-study-skills` 自動產生，請不要直接在這裡修改。每次更新都會自動檢查三種網站組不組得起來。
+
+## 授權
+
+MIT License（見 `LICENSE`）：可以自由使用、修改、分享，保留授權聲明即可。
 
 by D45菜菜撈撈

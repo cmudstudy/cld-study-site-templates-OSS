@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """發布前的對齊檢查：網站的模板程式與內嵌提示詞，是否和工具組 <kit> 完全一致。
-用法：align_check.py <index.html> <kit 資料夾>
+用法：python3 scripts/align_check.py <index.html> .（在網站資料夾裡執行）
 """
 import io, json, re, sys
 
@@ -20,7 +20,7 @@ def parts(html):
 
 
 s = io.open(page, encoding='utf-8').read()
-t = io.open(kit + '/assets/template.html', encoding='utf-8').read()
+t = io.open(kit + '/template.html', encoding='utf-8').read()
 got = parts(s)
 if got is None:
     print('  這一頁不是用這套模板組裝的（舊模板或舊版網站，找不到 <style id="base"> 或 <script id="app-code">）')
@@ -28,9 +28,7 @@ if got is None:
     sys.exit(1)
 pb, pc, pp = got
 tb, tc, _ = parts(t)
-pr = io.open(kit + '/references/prompt.md', encoding='utf-8').read()
-sc = io.open(kit + '/references/schema.md', encoding='utf-8').read().strip()
-want = pr.replace('{{SCHEMA}}', sc)
+want = io.open(kit + '/提示詞.md', encoding='utf-8').read()
 
 ok = True
 # 外掛（addons）：程式放在網站自己的 data.json，不算模板，但頁面上的 <script data-addon> 要和 data.json 一致
